@@ -1,0 +1,20 @@
+{
+  "name": "blogexpress",
+  "version": "1.0.0",
+  "description": "Creating A blog ",
+  "license": "ISC",
+  "author": "AP",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-handlebars": "^9.0.1"
+  }
+}
